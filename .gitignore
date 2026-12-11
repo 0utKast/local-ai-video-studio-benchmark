@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+models/
+salidas_4k/
+*.mp4
+*.safetensors
+*.pth
+*.gguf
+.env
